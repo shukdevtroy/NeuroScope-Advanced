@@ -1,0 +1,5 @@
+pycryptodome
+python-dotenv
+groq
+aiohttp 
+asyncio
