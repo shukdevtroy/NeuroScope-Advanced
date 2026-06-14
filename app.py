@@ -690,7 +690,6 @@ def create_gradio_app():
                 label="Multi-Provider Creative AI Assistant",
                 height=500,
                 show_label=True,
-                bubble_full_width=False,
                 show_copy_button=True
             )
             
