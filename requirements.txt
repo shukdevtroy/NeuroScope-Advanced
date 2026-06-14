@@ -3,4 +3,4 @@ python-dotenv
 groq
 aiohttp 
 asyncio
-gradio
+gradio==5.31.0
